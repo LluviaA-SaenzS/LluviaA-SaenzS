@@ -10,7 +10,6 @@ Estudiante de 7.º semestre de Ingeniería en Sistemas Computacionales, con espe
 - En curso: Google AI Essentials
 
 ## 🔬 Proyectos
-- [homelab-ubuntu-server](#): servidor Ubuntu en VirtualBox con acceso SSH remoto vía Tailscale
 - [POS](#): sistema de punto de venta (proyecto universitario)
 
 ## 🚧 En construcción
